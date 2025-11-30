@@ -1,0 +1,72 @@
+{
+  "attributes": [
+    {
+      "name": "name",
+      "type": "string",
+      "encrypted": false,
+      "required": true
+    },
+    {
+      "name": "phone",
+      "type": "string",
+      "encrypted": true,
+      "required": true
+    },
+    {
+      "name": "address",
+      "type": "text",
+      "encrypted": true,
+      "required": true
+    },
+    {
+      "name": "mail",
+      "type": "string",
+      "encrypted": true,
+      "required": true
+    },
+    {
+      "name": "gender",
+      "type": "string",
+      "encrypted": false,
+      "required": true
+    }
+  ],
+  "persons": [
+    {
+      "values": [
+        {"attribute_name": "name", "value": "thierry"},
+        {"attribute_name": "phone", "value": "010200304"},
+        {"attribute_name": "address", "value": "thierry's address"},
+        {"attribute_name": "mail", "value": "thierry@mail.fr"},
+        {"attribute_name": "gender", "value": "H"}
+      ]
+    },
+    {
+        "values": [
+            {"attribute_name": "name", "value": "gaetan"},
+            {"attribute_name": "phone", "value": "0908070403"},
+            {"attribute_name": "address", "value": "gaetan's address"},
+            {"attribute_name": "mail", "value": "gaetan@mail.fr"},
+            {"attribute_name": "gender", "value": "H"}
+        ]
+    },
+    {
+        "values": [
+            {"attribute_name": "name", "value": "emie"},
+            {"attribute_name": "phone", "value": "0506040201"},
+            {"attribute_name": "address", "value": "emie's address"},
+            {"attribute_name": "mail", "value": "emie@mail.fr"},
+            {"attribute_name": "gender", "value": "F"}
+        ]
+    },
+    {
+        "values": [
+            {"attribute_name": "name", "value": "salma"},
+            {"attribute_name": "phone", "value": "0807050201"},
+            {"attribute_name": "address", "value": "salma's address"},
+            {"attribute_name": "mail", "value": "salma@mail.fr"},
+            {"attribute_name": "gender", "value": "F"}
+        ]
+    }
+  ]
+}

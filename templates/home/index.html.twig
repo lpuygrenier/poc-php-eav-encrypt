@@ -1,0 +1,40 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}View Persons{% endblock %}
+
+{% block body %}
+<h1>Persons</h1>
+
+<div id="myGrid" style="height: 500px; width: 100%;" class="ag-theme-alpine"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/ag-grid-community/dist/ag-grid-community.min.js"></script>
+<script>
+    const columnDefs = [
+        { field: 'id', headerName: 'ID', sortable: true, filter: true },
+        {% for attribute in attributes %}
+        { field: '{{ attribute.attributeName }}', headerName: '{{ attribute.attributeName }}', sortable: true, filter: true },
+        {% endfor %}
+    ];
+
+    const rowData = [
+        {% for person in persons %}
+        {
+            id: {{ person.id }},
+            {% for attribute in attributes %}
+            '{{ attribute.attributeName }}': '{{ person[attribute.attributeName]|default('') }}',
+            {% endfor %}
+        },
+        {% endfor %}
+    ];
+
+    const gridOptions = {
+        columnDefs: columnDefs,
+        rowData: rowData,
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const gridDiv = document.querySelector('#myGrid');
+        agGrid.createGrid(gridDiv, gridOptions);
+    });
+</script>
+{% endblock %}
